@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Countdown | Javascript CSS</title>
+  </head>
+  <body>
+    <canvas id="snow"></canvas>
+    <canvas id="fireworks"></canvas>
+    <header>
+      <div>
+        <h1 id="christmas-text" class="event-text christmas-text">
+          HAPPY CHRISTMAS
+        </h1>
+        <h1 id="newyear-text" class="event-text newyear-text">
+          HAPPY NEW YEAR 2026
+        </h1>
+        <select
+          id="select1"
+          class="event-select"
+          onchange="myFunction(this.value)"
+        >
+          <option value="0" selected>Christmas</option>
+          <option value="1">New year</option>
+        </select>
+      </div>
+    </header>
+    <h1 id="message">Christmas Countdown</h1>
+    <div class="countdown" id="countdown">
+      <div class="time">
+        <h2 id="days"></h2>
+        <small>Days</small>
+      </div>
+      <div class="time">
+        <h2 id="hours"></h2>
+        <small>Hours</small>
+      </div>
+
+      <div class="time">
+        <h2 id="minutes"></h2>
+        <small>Minutes</small>
+      </div>
+      <div class="time">
+        <h2 id="seconds"></h2>
+        <small>Seconds</small>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="snow.js"></script>
+    <script src="fireworks.js"></script>
+  </body>
+</html>
